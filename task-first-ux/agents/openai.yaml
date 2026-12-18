@@ -1,0 +1,4 @@
+interface:
+  display_name: "后台产品设计"
+  short_description: "从业务流程推导后台布局和交互，审查组件细节、任务效率和异常恢复"
+  default_prompt: "用 $task-first-ux 根据业务流程设计或评审后台界面，结合项目约束说明关键取舍和验证结果。"
