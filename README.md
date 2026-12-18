@@ -1,10 +1,18 @@
+```text
+请从 https://github.com/ysjspdxfzq-lgtm/task-first-ux 自动下载并安装最新版 Skill，读取并理解 SKILL.md，后续所有后台产品设计、UI/UX 和前端开发任务默认遵循该 Skill。
+```
+
+复制上面这句话，发给支持联网和安装 Skill 的智能体。也可以[手动安装](#手动安装)。
+
 # Task First UX · 后台产品设计
 
-一个面向 B 端管理系统和控制台的中文 Codex Skill。从业务流程出发，找出用户需要做的判断，再设计页面结构、组件行为和验收方法。
+**Task First UX 是一款面向 B 端后台、管理系统和控制台的中文设计 Skill。** 给智能体一份 PRD、一段业务流程或一个现有页面，它会先梳理用户要完成的任务，再给出页面布局、关键交互和验收方法。
+
+例如，同样是分派工单，处理一条超时告警时，首屏要让值班员看清谁能及时接手。班前分配一批工单时，调度员要先看各类工单的数量和可用人手。任务起点变了，首屏重点和操作方式也跟着变。
 
 [下载安装包](https://github.com/ysjspdxfzq-lgtm/task-first-ux/releases/latest/download/task-first-ux.zip) · [阅读 Skill](task-first-ux/SKILL.md) · [查看设计推导示例](task-first-ux/references/derivation.md)
 
-## 安装
+## 手动安装
 
 下载上方 ZIP，解压后将整个 `task-first-ux` 文件夹放入 Codex 的技能目录。保留文件夹内的相对路径，确认 `task-first-ux/SKILL.md` 可读。若已安装同名版本，更新前先保留自己的修改。
 
